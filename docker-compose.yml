@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres:13
+    container_name: my-postgres-from-yml
+    environment:
+      POSTGRES_DB: testdb
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 123456
+    ports:
+      - "5434:5432"
